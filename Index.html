@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Hollow Knight</title>
+  <link rel="stylesheet" href="./Estilos/Indice.css">>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body, html {
+      height: 100%;
+    }
+
+    /* Fondo animado */
+    #fondo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    /* Capa oscura */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      z-index: -1;
+    }
+
+    /* Contenedor principal */
+    main {
+      display: flex;
+      height: 100%;
+      color: white;
+    }
+
+    /* Contenido izquierdo */
+    .content {
+      flex: 3;
+      padding: 40px;
+    }
+
+    .content h1 {
+      font-size: 64px;
+      margin-bottom: 20px;
+    }
+
+    .content video {
+      width: 80%;
+      border-radius: 10px;
+    }
+
+    /* Índice derecho */
+    .sidebar {
+      flex: 1;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      margin: 10px 0;
+      text-align: center;
+    }
+
+    .sidebar a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+ <div align="center" class="title-box">
+    <h1>Hollow Knight</h1>
+  </div>
+
+  <!-- Fondo -->
+  <video id="fondo" autoplay muted loop>
+    <source src="./Videos/Fondo-Indice.mp4" >
+  </video>
+
+  <div class="overlay"></div>
+
+  <main>
+    <!-- Lado izquierdo -->
+	
+	
+	
+   <div class="video-box">
+  <video autoplay muted loop controls>
+    <source src="./Videos/Trailer-original.mp4" type="video/mp4">
+  </video>
+</div>
+
+
+    <!-- Índice derecho -->
+    <nav class="site-index">
+      <h2>Índice</h2>
+      <a href="./Paginas/historia.html">Historia</a>
+      <a href="./Paginas/Creadores.html">Creadores</a>
+      <a href="./Paginas/Curiosidades.html">Curiosidades</a>
+      <a href="./Paginas/Diario-del-cazador.html">Diario del cazador</a>
+      <a href="./Paginas/jefes.html">Jefes</a>
+	  <a href="./Paginas/Mapa.html">Mapa</a>
+	  <a href="./Paginas/Fuentes.html">Fuentes</a>
+	  
+	  <a href="../MisSitioWeb-DFJL/Index-DFJL.html">Index de paginas 1 a 12</a>
+    </nav>
+  </main>
+
+ <h2 align="left">Proyecto del Alumno "Domínguez Flores José Luis" del 
+ <br>
+ Estudio Técnico Especializado en Computación de la ENP 9 "Pedro de Alba"</h2>
+
+
+
+</body>
+</html>
+

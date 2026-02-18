@@ -1,0 +1,154 @@
+body.menu  {
+	background-color: 	Black;
+	background-image: url("../Imagenes/Fondo-jefes.jpg");
+	background-position: center;
+}
+
+
+}
+h1 {
+  color: white;
+
+ 
+}
+
+.jefes {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 40px;
+}
+
+.jefe {
+  display: flex;
+  color: white;
+  align-items: center;
+  gap: 20px;
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  margin-right: 310px;
+  box-shadow:
+    0 0 10px #b026ff,
+    0 0 25px #b026ff,
+    0 0 50px rgba(176, 38, 255, 0.85);
+
+  animation: neonGlowPurple 2.5s infinite alternate;
+}
+
+.jefe img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+.jefe h2 {
+  margin: 0;
+  color: #38bdf8;
+  
+}
+
+
+
+  }
+}
+
+.page {
+  display: flex;
+}
+
+.bosses-content {
+  width: calc(100% - 300px);
+  padding: 40px;
+}
+
+.site-index {
+  position: fixed;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 260px;
+  height: 97%;
+
+  background: rgba(0,0,0,0.7);
+  border: 2px solid #b026ff;
+  border-radius: 15px;
+
+  box-shadow:
+    0 0 15px #b026ff,
+    0 0 30px rgba(176, 38, 255, 0.8);
+
+  padding: 20px;
+}
+
+.site-index a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+.site-index a:hover {
+  color: #b026ff;
+}
+
+.title-box {
+  margin: auto;
+  margin-bottom: 0px;
+}
+
+.title-box h1 {
+  text-shadow:
+    0 0 10px rgba(176, 38, 255, 0.8),
+    0 0 25px rgba(176, 38, 255, 0.6);
+	color: black;
+	font-size: 50;
+	text-align: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+@keyframes neonGlowPurple {
+  0% {
+    box-shadow:
+      0 0 10px #b026ff,
+      0 0 20px rgba(176, 38, 255, 0.6);
+  }
+  50% {
+    box-shadow:
+      0 0 25px #b026ff,
+      0 0 50px rgba(176, 38, 255, 0.9);
+  }
+  100% {
+    box-shadow:
+      0 0 10px #b026ff,
+      0 0 20px rgba(176, 38, 255, 0.6);
+  }
+}
+
+h3 {
+	color:white;
+}
+
+h3.Titulo {
+	
+text-align: center;
+font-size: 36;
+}
+	
+h2 {
+	font-size: 40px;
+  margin-bottom: 30px;
+    text-shadow:
+    0 0 10px rgba(176, 38, 255, 0.8),
+    0 0 25px rgba(176, 38, 255, 0.6);
+	color: white;
+	font-size: 25;
+	text-align: center;
+    
+}
